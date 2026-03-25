@@ -1,0 +1,135 @@
+.alert-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+
+.alert-modal {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  width: 100%;
+  max-width: 360px;
+  box-shadow: var(--shadow-glass);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.alert-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 24px 24px 0;
+}
+
+.alert-icon-container {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.alert-icon-container.warning {
+  background: rgba(245, 158, 11, 0.1);
+  color: #f59e0b;
+}
+
+.alert-icon-container.error {
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+.alert-icon-container.info {
+  background: rgba(59, 130, 246, 0.1);
+  color: #3b82f6;
+}
+
+.alert-close-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 6px;
+}
+
+.alert-close-btn:hover {
+  background: #334155;
+  color: var(--text-main);
+}
+
+.alert-body {
+  padding: 16px 24px 24px;
+}
+
+.alert-body h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.alert-body p {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.alert-footer {
+  padding: 16px 24px;
+  background: rgba(15, 23, 42, 0.5); 
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  border-top: 1px solid var(--border-color);
+}
+
+.alert-btn {
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+}
+
+.cancel-btn {
+  background: transparent;
+  color: #000; 
+  border: 1px solid var(--border-color);
+}
+
+.confirm-btn.warning {
+  background: #f59e0b;
+  color: white;
+}
+.confirm-btn.warning:hover {
+  background: #d97706;
+}
+
+.confirm-btn.error {
+  background: #ef4444;
+  color: white;
+}
+.confirm-btn.error:hover {
+  background: #dc2626;
+}
+
+.confirm-btn.info {
+  background: var(--primary-color);
+  color: white;
+}
+.confirm-btn.info:hover {
+  background: var(--primary-hover);
+}
